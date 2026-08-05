@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "price": 59.99,
+        "description": "Noise cancelling over-ear headphones with 20h battery",
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+    },
+    {
+        "id": 2,
+        "name": "Mechanical Keyboard",
+        "price": 89.99,
+        "description": "RGB Backlit Mechanical Gaming Keyboard",
+        "image": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=400"
+    },
+    {
+        "id": 3,
+        "name": "Smart Watch",
+        "price": 129.99,
+        "description": "Fitness tracker with heart rate monitor",
+        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+    }
+]
