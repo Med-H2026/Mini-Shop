@@ -1,23 +1,62 @@
 [
-    {
-        "id": 1,
-        "name": "Wireless Headphones",
-        "price": 59.99,
-        "description": "Noise cancelling over-ear headphones with 20h battery",
-        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
-    },
-    {
-        "id": 2,
-        "name": "Mechanical Keyboard",
-        "price": 89.99,
-        "description": "RGB Backlit Mechanical Gaming Keyboard",
-        "image": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=400"
-    },
-    {
-        "id": 3,
-        "name": "Smart Watch",
-        "price": 129.99,
-        "description": "Fitness tracker with heart rate monitor",
-        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
-    }
+  {
+    "id": 1,
+    "name": "Laptop Pro 15\"",
+    "price": 999.99,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400"
+  },
+  {
+    "id": 2,
+    "name": "Wireless Headphones",
+    "price": 199.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+  },
+  {
+    "id": 3,
+    "name": "Mechanical Keyboard",
+    "price": 129.50,
+    "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400"
+  },
+  {
+    "id": 4,
+    "name": "4K Webcam",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400"
+  },
+  {
+    "id": 5,
+    "name": "Smart Watch",
+    "price": 249.00,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+  },
+  {
+    "id": 6,
+    "name": "Gaming Mouse",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400"
+  },
+  {
+    "id": 7,
+    "name": "Bluetooth Speaker",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400"
+  },
+  {
+    "id": 8,
+    "name": "4K Monitor 27\"",
+    "price": 349.99,
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a4baf658e7?w=400"
+  },
+  {
+    "id": 9,
+    "name": "USB-C Hub",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=400"
+  },
+  {
+    "id": 10,
+    "name": "Phone Stand",
+    "price": 14.99,
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400"
+  }
 ]
