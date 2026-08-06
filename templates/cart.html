@@ -1,32 +1,32 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>Your Cart</title>
-        <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
-    </head>
-    <body>
-        <header>
-            <h1>Your Shopping Cart</h1>
-            <a href="{{url_for('home')}}" class="cart-link">Continue Shopping</a>
-        </header>
+{% extends "base.html" %}
 
-        {% if cart_items %}
-            {% for item in cart_items %}
-            <div class="cart-item">
-                <img src="{{item.image}}" alt="{{item.name}}" width="100">
-                <div>
-                    <h3>{{item.name}}</h3>
-                    <p>Quantity: {{item.quantity}}</p>
-                    <p class="price">${{item.price}} x {{item.quantity}} = ${{"%.2f"| format(item.subtotal)}}</p>
-                </div>
-                <a href="{{url_for('remove_from_cart',product_id=item.id)}}" class="btn">Remove</a>
+{% block title %}Your Cart - MiniShop{% endblock %}
+
+{% block content %}
+<h1>Your Shopping Cart</h1>
+{% if cart_items %}
+    {% for item in cart_items %}
+    <div class="cart-item">
+        <img src="{{ item.image }}" width="100">
+        <div>
+            <h3>{{ item.name }}</h3>
+            <p class="price">${{ item.price }} x {{ item.quantity }} = ${{ "%.2f"|format(item.subtotal) }}</p>
+            
+            <div class="qty-buttons">
+                <a href="{{ url_for('update_cart', product_id=item.id, action='decrease') }}">-</a>
+                <span>{{ item.quantity }}</span>
+                <a href="{{ url_for('update_cart', product_id=item.id, action='increase') }}">+</a>
             </div>
-            {% endfor %}
-            <h2>Total: ${{"%.2f"|format(total)}}</h2>
-            <a href="#" class="btn">Checkout</a>
-        {% else %}
-            <p>Your cart is empty! <a href="{{url_for('home')}}">Go Shopping!</a> </p>
-        {% endif %}
-    </body>
-</html>
+            <a href="{{ url_for('remove_from_cart', product_id=item.id) }}" class="remove-btn">Remove</a>
+        </div>
+    </div>
+    {% endfor %}
+    <h2 class="total">Total: ${{ "%.2f"|format(total) }}</h2>
+    <div class="cart-actions">
+        <a href="{{url_for('clear_cart')}}" class="btn clear">Clear Cart</a>
+        <a href="{{url_for('checkout')}}" class="btn checkout">Checkout</a>
+    </div>   
+{% else %}
+    <p>Your cart is empty 😢</p>
+{% endif %}
+{% endblock %}
