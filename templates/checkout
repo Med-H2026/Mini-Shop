@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}Order Success - MiniShop{% endblock %}
+
+{% block content %}
+<div class="success-box">
+    <h1>🎉 Order Placed Successfully!</h1>
+    <p>Thank you for your purchase.</p>
+    <h2>Order Total: ${{ "%.2f"|format(total) }}</h2>
+    <p>You'll receive a confirmation email soon.</p>
+    <a href="{{ url_for('home') }}" class="btn">Continue Shopping</a>
+</div>
+{% endblock %}
