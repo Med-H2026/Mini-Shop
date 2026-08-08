@@ -7,6 +7,7 @@ app.secret_key = "supersecretkey" # needed for cart later
 def load_products():
     with open('products.json','r',encoding='utf-8') as f:
         return json.load(f)
+    
 def get_product(product_id):
     products = load_products()
     for product in products:
@@ -18,6 +19,19 @@ def get_product(product_id):
 def home():
     products = load_products()
     return render_template('index.html', products=products)
+
+@app.route('/search')
+def search():
+    query = request.args.get('q','').lower()
+    products = load_products()
+    results = [p for p in products if query in p['name'].lower()]
+    return render_template('index.html', query=query, products=results)
+
+@app.route('/category/<category_name>')
+def category(category_name):
+    products = load_products()
+    results = [p for p in products if p['category'].lower() == category_name.lower()]
+    return render_template('index.html',products=results,category=category_name)
 
 @app.route('/product/<int:product_id>')
 def product_detail(product_id):
