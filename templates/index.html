@@ -3,9 +3,20 @@
 {% block title %}Home - MiniShop{% endblock %}
 
 {% block content %}
-<h1>Our Products</h1>
+{% if category %}
+    <h2>Category:{{category}}</h2>
+{% else %}
+    <h2>Our Products</h2>
+{% endif%}
 <div class="product-grid">
 {% for product in products %}
+    {% if query%}
+        <h2>Results for "{{query}}"</h2>
+    {% endif %}
+    {% if not products %}
+        <p style="text-align: center;">No products found for "{{query}}"</p>
+    {% endif %}
+    
     <div class="product-card">
         <img src="{{ product.image }}" alt="{{ product.name }}">
         <h2>{{ product.name }}</h2>
